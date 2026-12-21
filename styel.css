@@ -1,0 +1,23 @@
+body {
+    background-color: #f8f9fa;
+}
+
+main {
+    border: 2px solid #212529;
+}
+
+textarea {
+    resize: none;
+    height: 120px;
+}
+
+.product-search {
+    max-width: 300px;
+}
+
+@media (max-width: 768px) {
+    main {
+        width: 95% !important;
+        padding: 1rem !important;
+    }
+}
